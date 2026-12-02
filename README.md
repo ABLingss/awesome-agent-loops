@@ -86,6 +86,7 @@ cd awesome-agent-loops
 - [grill-with-docs](https://www.skills.sh/mattpocock/skills/grill-with-docs) — 用仓库文档反向检查设计。
 - [ui-test](https://officialskills.sh/skill/ui-test) — 在 Loop 停止前运行对抗式 UI 检查。
 - [web-quality-audit](https://officialskills.sh/skill/web-quality-audit) — 检查性能、无障碍、SEO 和最佳实践。
+- [Akii SEO Audit](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/blob/main/skills/seo-audit/SKILL.md) - 检查网站的可抓取性、可索引性和 JavaScript 渲染，并列出优先修复的事项。
 - [variant-analysis](https://officialskills.sh/skill/variant-analysis) — 从一个漏洞继续搜索相似漏洞。
 - [yeet](https://officialskills.sh/skill/yeet) — 自动完成 Git 暂存到 Pull Request 的流程。
 - [remotion-best-practices](https://www.skills.sh/remotion-dev/skills/remotion-best-practices) — 保证多轮视频生成的一致性。
@@ -182,6 +183,7 @@ For DSH plugins too, clone the repository and run `./install-skills.sh --dsh`.
 - [grill-with-docs](https://www.skills.sh/mattpocock/skills/grill-with-docs) — Questions a design against its repository documentation.
 - [ui-test](https://officialskills.sh/skill/ui-test) — Runs adversarial UI checks before a loop stops.
 - [web-quality-audit](https://officialskills.sh/skill/web-quality-audit) — Verifies performance, accessibility, SEO, and best practices.
+- [Akii SEO Audit](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/blob/main/skills/seo-audit/SKILL.md) - Checks crawlability, indexability and JavaScript rendering, and prioritizes fixes.
 - [variant-analysis](https://officialskills.sh/skill/variant-analysis) — Searches for related vulnerabilities after one is found.
 - [yeet](https://officialskills.sh/skill/yeet) — Automates the final Git staging-to-pull-request path.
 - [remotion-best-practices](https://www.skills.sh/remotion-dev/skills/remotion-best-practices) — Keeps repeated video-generation runs consistent.
