@@ -89,6 +89,7 @@ cd awesome-agent-loops
 - [variant-analysis](https://officialskills.sh/skill/variant-analysis) — 从一个漏洞继续搜索相似漏洞。
 - [yeet](https://officialskills.sh/skill/yeet) — 自动完成 Git 暂存到 Pull Request 的流程。
 - [remotion-best-practices](https://www.skills.sh/remotion-dev/skills/remotion-best-practices) — 保证多轮视频生成的一致性。
+- [hyperframes](https://www.skills.sh/heygen-com/hyperframes/hyperframes) — 用 HTML 编写视频，每轮先预览和检查，再确定性地渲染成 MP4。
 - [skill-creator](https://www.skills.sh/anthropics/skills/skill-creator) — 创建、测试和发布可复用 Skill。
 - [Ralph Loop plugin](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/ralph-loop) — 让 Claude Code 围绕目标持续迭代并在条件满足时停止。
 - [Agon](https://github.com/AutoResearch-Factory/Agon) — 基于 Prompt Economy 的全学科自动科研 Claude Code 插件，在所有 autoresearch 系统中提示词量最小：18 个角色的 prompt 一共 230.6 KiB。
@@ -185,6 +186,7 @@ For DSH plugins too, clone the repository and run `./install-skills.sh --dsh`.
 - [variant-analysis](https://officialskills.sh/skill/variant-analysis) — Searches for related vulnerabilities after one is found.
 - [yeet](https://officialskills.sh/skill/yeet) — Automates the final Git staging-to-pull-request path.
 - [remotion-best-practices](https://www.skills.sh/remotion-dev/skills/remotion-best-practices) — Keeps repeated video-generation runs consistent.
+- [hyperframes](https://www.skills.sh/heygen-com/hyperframes/hyperframes) — Writes videos as HTML, previews and lints each pass, then renders them deterministically to MP4.
 - [skill-creator](https://www.skills.sh/anthropics/skills/skill-creator) — Creates, tests, and publishes a reusable skill.
 - [Ralph Loop plugin](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/ralph-loop) — Runs goal-oriented Claude Code iterations with a stop condition.
 - [Agon](https://github.com/AutoResearch-Factory/Agon) — Runs autonomous research in any discipline as reusable agent loops, with the smallest prompt footprint among autoresearch systems (18 roles, 230.6 KiB total).
