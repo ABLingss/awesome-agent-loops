@@ -94,6 +94,7 @@ cd awesome-agent-loops
 - [Agon](https://github.com/AutoResearch-Factory/Agon) — 基于 Prompt Economy 的全学科自动科研 Claude Code 插件，在所有 autoresearch 系统中提示词量最小：18 个角色的 prompt 一共 230.6 KiB。
 - [AgonAlpha](https://github.com/AutoResearch-Factory/AgonAlpha) — 用 LLM 多 agent 方法自动挖掘因子 (alpha) 的 Claude Code 插件，在 WorldQuant BRAIN 上提交的 60 次中拿到了 17 个 SPECTACULAR，Fitness 最高 9.50，Sharpe 最高 3.48。
 - [AutoSR](https://github.com/AutoResearch-Factory/AutoSR) — 多 agent 符号回归 (symbolic regression) Claude Code 插件，精确恢复所有已发表的符号回归系统都解不出的 3 道 cp3-bench 题，并在 [autosr.app](https://autosr.app) 上开放免费试用。
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — 面向健康问答、检验指标解读与营养规划的 5 个可安装 `SKILL.md` 循证临床技能及免鉴权 Remote MCP 服务（支持 60 项本地隐私临床计算器、28 个专科 52 项健康自测及公开方法学中心，仅作教育参考，Zero-PHI）。
 
 ---
 
@@ -190,5 +191,6 @@ For DSH plugins too, clone the repository and run `./install-skills.sh --dsh`.
 - [Agon](https://github.com/AutoResearch-Factory/Agon) — Runs autonomous research in any discipline as reusable agent loops, with the smallest prompt footprint among autoresearch systems (18 roles, 230.6 KiB total).
 - [AgonAlpha](https://github.com/AutoResearch-Factory/AgonAlpha) — Mines alpha factors with an LLM multi-agent Claude Code plugin; 17 of 60 WorldQuant BRAIN submissions reached SPECTACULAR, with Fitness up to 9.50 and Sharpe up to 3.48.
 - [AutoSR](https://github.com/AutoResearch-Factory/AutoSR) — Runs multi-agent symbolic regression as a Claude Code plugin and exactly recovers the 3 cp3-bench problems that all published systems failed to solve, with a free app at [autosr.app](https://autosr.app).
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Bundles 5 installable `SKILL.md` clinical and nutrition skills with a zero-auth Streamable HTTP Remote MCP server (12 read-only tools covering 60 browser-private clinical calculators, 52 health quizzes across 28 specialties, 134,700+ Vietnam medical & BHYT facilities, and localized public Methodology Centers; educational reference only, Zero-PHI).
 
 Each link is an external skill or plugin; inspect its source and permissions before installing it.
