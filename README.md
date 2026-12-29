@@ -78,6 +78,7 @@ cd awesome-agent-loops
 - [webapp-testing](https://www.skills.sh/officialskills/webapp-testing) — 通过浏览器自动化测试本地 Web 应用。
 - [agent-qa-authoring](https://github.com/vostride/agent-qa/tree/main/skills/agent-qa-authoring) — 为 [agent-qa](https://vostride.com) 编写自然语言 Web 和移动测试，并检查测试契约。
 - [design-os-designer](https://github.com/jangtrinh/design-os/tree/main/skills/design-os-designer) — 免费的 UI 设计循环（构思、构建、检查、交付、调整），只有确定性的 `ui` 审美与无障碍检查和三种宽度截图检查通过后才算完成；源码可见（PolyForm Shield 许可）。
+- [spiral](https://github.com/krautdawg/spiral-self-improvement-loops) — 分析代码仓库，按价值排序值得构建的自我改进循环；如果没有值得做的，就直接说明。
 
 ## Research & Automation Skills / 调研与自动化技能
 
@@ -174,6 +175,7 @@ For DSH plugins too, clone the repository and run `./install-skills.sh --dsh`.
 - [webapp-testing](https://www.skills.sh/officialskills/webapp-testing) — Tests local web applications through browser automation.
 - [agent-qa-authoring](https://github.com/vostride/agent-qa/tree/main/skills/agent-qa-authoring) — Authors natural-language web and mobile tests for [agent-qa](https://vostride.com) and checks their test contracts.
 - [design-os-designer](https://github.com/jangtrinh/design-os/tree/main/skills/design-os-designer) — Free UI design loop (concept, build, check, hand over, adjust) that only counts as done after the deterministic `ui` taste and accessibility gate and a three-width look pass; source-available (PolyForm Shield).
+- [spiral](https://github.com/krautdawg/spiral-self-improvement-loops) — Ranks the self-improvement loops worth building in a code repository, or says none is.
 
 ## Research & Automation Skills
 
